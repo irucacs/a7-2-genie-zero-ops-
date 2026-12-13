@@ -3,7 +3,7 @@ bundle:
 
 variables:
   a7_2_git_url:
-    default: https://github.com/irucacs/a7-2-genie-zero-ops
+    default: https://github.com/irucacs/a7-2-genie-zero-ops-
   a7_2_git_branch:
     default: main
 
